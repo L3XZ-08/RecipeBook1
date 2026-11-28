@@ -1,4 +1,5 @@
-
+import java.util.ArrayList;
+import java.util.Arrays;
 /**
  * Write a description of class MainDish here.
  *
@@ -8,28 +9,24 @@
 public class MainDish extends Recipe
 {
     // instance variables - replace the example below with your own
-
-    private String protein;
-    
+    private String [] meat;
 
     /**
      * Constructor for objects of class MainDish
      */
     public MainDish()
     {
-        // initialise instance variables
+        String [] meat = {"Chicken","Beef","Pork","Lamb","Fish"};
        
     }
-
-    /**
-     * An example of a method - replace this comment with your own
-     *
-     * @param  y  a sample parameter for a method
-     * @return    the sum of x and y
-     */
     public boolean ContainsProtein()
     {
-        // put your code here
-        
+        int i = 0;
+        for(i = 0; i <= ingredients.size(); i++){
+            if(ingredients.contains(meat)) {
+                return true;
+            }
+        }
+        return false;
     }
 }

@@ -1,4 +1,4 @@
-import java.util;
+import java.lang.String;
 /**
  * Write a description of class RecipeBook here.
  *
@@ -10,7 +10,6 @@ public class RecipeBook
 
 {
     // instance variables - replace the example below with your own
-   
     private Recipe r;
     private String authors;
     private int pages;
@@ -22,23 +21,17 @@ public class RecipeBook
     public RecipeBook()
     {
         Recipe r = new Recipe();
-        authors = "Denelds and David";
+        authors = "Denerlds and David";
         year = "2026";
         pages = 30;
         
     }
 
-    /**
-     * An example of a method - replace this comment with your own
-     *
-     * @param  y  a sample parameter for a method
-     * @return    the sum of x and y
-     */
     public String getBookAuthors()
     {
         return authors;
     }
-    public String getBookPages()
+    public int getBookPages()
     {
         return pages;
     }
@@ -48,7 +41,7 @@ public class RecipeBook
     }
     public String getAllRecipes()
     {
-        return recipes;
+        return recipe;
     }
     
     

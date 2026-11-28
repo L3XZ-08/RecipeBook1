@@ -8,8 +8,7 @@
 public class Drink extends Recipe
 {
     // instance variables - replace the example below with your own
-    
-    private int amountOfAlcohol;
+    private int x;
 
     /**
      * Constructor for objects of class Drink
@@ -17,7 +16,7 @@ public class Drink extends Recipe
     public Drink()
     {
         // initialise instance variables
-        
+        x = 0;
     }
 
     /**
@@ -26,9 +25,9 @@ public class Drink extends Recipe
      * @param  y  a sample parameter for a method
      * @return    the sum of x and y
      */
-    public int getAlcoholPercentage()
+    public int sampleMethod(int y)
     {
         // put your code here
-        
+        return x + y;
     }
 }
