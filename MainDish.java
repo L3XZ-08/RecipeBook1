@@ -10,20 +10,22 @@ public class MainDish extends Recipe
 {
     // instance variables - replace the example below with your own
     private String [] meat;
+    
 
     /**
      * Constructor for objects of class MainDish
      */
-    public MainDish()
+    public MainDish(String item)
     {
-        String [] meat = {"Chicken","Beef","Pork","Lamb","Fish"};
-       
+       meat = new String [] {"Chicken","Beef","Pork","Lamb","Fish"};
+       recipeType = "MainDish";
+       ingredients = new ArrayList<String>();
+       ingredients.add(item);
     }
     public boolean ContainsProtein()
     {
-        int i = 0;
-        for(i = 0; i <= ingredients.size(); i++){
-            if(ingredients.contains(meat)) {
+        for (String food : ingredients){
+            if(food.equals("Chicken") || food.equals("Beef") || food.equals("Pork") || food.equals("Lamb") || food.equals("Fish")) {
                 return true;
             }
         }

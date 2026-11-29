@@ -16,6 +16,7 @@ public class Dessert extends Recipe
     public Dessert(String recipe)
     {
         this.recipe = recipe;
+        recipeType = "Dessert";
     }
     /**
      * An example of a method - replace this comment with your own

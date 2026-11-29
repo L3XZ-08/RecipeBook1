@@ -20,6 +20,7 @@ public class Drink extends Recipe
         this.amountOfAlcohol = amountOfAlcohol;
         glassCapacity = 350; 
         percentage = 100;
+        recipeType = "Drink";
     }
 
     public void setAmountOfAlcohol(double newAmountOfAlcohol)

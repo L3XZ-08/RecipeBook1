@@ -13,7 +13,7 @@ public class Recipe
     private int cookingTime;
     public ArrayList<String> ingredients;
     private int servings;
-    private String recipeType;
+    public String recipeType;
     /**
      * Constructor for objects of class Recipe
      */
@@ -22,8 +22,8 @@ public class Recipe
       time = 30;
       this.cookingTime = cookingTime;
       this.servings = servings;
-      recipeType = "";
-      this.ingredients = ingredients;
+      ingredients = new ArrayList<String>();
+      recipeType = "Recipe";
     }
     public void setCookingTime(int newCookingTime)
     {
@@ -38,10 +38,6 @@ public class Recipe
         this.ingredients = ingredients;
         //new java.util.ArrayList<String>(java.util.Arrays.asList
     }
-    public String getTypeOfRecipe()
-    {
-        return recipeType;
-    }
     public String getAllIngredients()
     {
         return "This recipe contains " + ingredients;
@@ -49,6 +45,10 @@ public class Recipe
     public int amountOfServings()
     {
         return servings;
+    }
+    public String getRecipeType()
+    {
+        return recipeType;
     }
     public boolean isQuickToPrepare()
     {
