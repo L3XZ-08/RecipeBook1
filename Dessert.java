@@ -1,4 +1,5 @@
-
+import java.util.ArrayList;
+import java.util.Arrays;
 /**
  * Write a description of class Dessert here.
  *
@@ -7,27 +8,36 @@
  */
 public class Dessert extends Recipe
 {
-    // instance variables - replace the example below with your own
-    private int x;
-
-    /**
+    private String recipe;
+    private boolean gluten;
+  /**
      * Constructor for objects of class Dessert
      */
-    public Dessert()
+    public Dessert(String recipe)
     {
-        // initialise instance variables
-        x = 0;
+        this.recipe = recipe;
     }
-
-    /**
+/**
      * An example of a method - replace this comment with your own
      *
      * @param  y  a sample parameter for a method
      * @return    the sum of x and y
      */
-    public int sampleMethod(int y)
+    public boolean isGluten()
     {
-        // put your code here
-        return x + y;
+        if(recipe.contains("gluten") || 
+           recipe.contains("wheat") ||
+           recipe.contains("barley")||
+           recipe.contains("rye"))
+        {
+            return true;
+        }
+        else
+        {
+            return false;
+        }
     }
 }
+
+
+
