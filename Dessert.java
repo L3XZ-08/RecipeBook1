@@ -10,14 +10,14 @@ public class Dessert extends Recipe
 {
     private String recipe;
     private boolean gluten;
-  /**
+    /**
      * Constructor for objects of class Dessert
      */
     public Dessert(String recipe)
     {
         this.recipe = recipe;
     }
-/**
+    /**
      * An example of a method - replace this comment with your own
      *
      * @param  y  a sample parameter for a method

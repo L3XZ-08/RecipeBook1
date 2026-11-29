@@ -44,7 +44,7 @@ public class Recipe
     }
     public String getAllIngredients()
     {
-        return"This recipe contains " + ingredients;
+        return "This recipe contains " + ingredients;
     }
     public int amountOfServings()
     {

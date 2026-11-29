@@ -8,26 +8,38 @@
 public class Drink extends Recipe
 {
     // instance variables - replace the example below with your own
-    private int x;
-
+    private double amountOfAlcohol; //In ml
+    private double glassCapacity;  // In ml
+    private double percentage;
     /**
      * Constructor for objects of class Drink
      */
     public Drink()
     {
         // initialise instance variables
-        x = 0;
+        this.amountOfAlcohol = amountOfAlcohol;
+        glassCapacity = 350; 
+        percentage = 100;
     }
 
-    /**
-     * An example of a method - replace this comment with your own
-     *
-     * @param  y  a sample parameter for a method
-     * @return    the sum of x and y
-     */
-    public int sampleMethod(int y)
+    public void setAmountOfAlcohol(double newAmountOfAlcohol)
     {
-        // put your code here
-        return x + y;
+        if ( newAmountOfAlcohol < 0 || newAmountOfAlcohol > 350)
+        {
+            throw new IllegalArgumentException("Amount of alcohol must be between 0ml and 350ml");
+        }
+        this.amountOfAlcohol = newAmountOfAlcohol;
+    }
+    public double getAmountOfAlcohol()
+    {
+        return amountOfAlcohol;
+    }
+    public String getAlcoholPercentage()
+    {
+        if(amountOfAlcohol != 0)
+        {
+            return (amountOfAlcohol/glassCapacity) * percentage + "%";
+        } 
+        return "This drink is alcohol free";
     }
 }
