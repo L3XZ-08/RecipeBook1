@@ -14,7 +14,7 @@ public class RecipeBook
     private String authors;
     private int pages;
     private String year;
-    private String recipe;
+    private String recipeType;
     /**
      * Constructor for objects of class RecipeBook
      */
@@ -24,7 +24,7 @@ public class RecipeBook
         authors = "Denerlds and David";
         year = "2026";
         pages = 30;
-        
+        recipeType = "Main Dish, Desserts and Drinks";
     }
 
     public String getBookAuthors()
@@ -41,8 +41,6 @@ public class RecipeBook
     }
     public String getAllRecipes()
     {
-        return recipe;
+        return recipeType;
     }
-    
-    
 }
