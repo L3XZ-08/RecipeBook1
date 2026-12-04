@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=Drink
+comment0.text=\r\n\ Write\ a\ description\ of\ class\ Drink\ here.\r\n\r\n\ @author\ (your\ name)\r\n\ @version\ (a\ version\ number\ or\ a\ date)\r\n
+comment1.params=
+comment1.target=Drink()
+comment1.text=\r\n\ Constructor\ for\ objects\ of\ class\ Drink\r\n
+comment2.params=newAmountOfAlcohol
+comment2.target=void\ setAmountOfAlcohol(double)
+comment3.params=
+comment3.target=double\ getAmountOfAlcohol()
+comment4.params=
+comment4.target=java.lang.String\ getAlcoholPercentage()
+numComments=5
